@@ -1,3 +1,5 @@
+> **Moved:** this history continues, merged with its regulations, session-laws and constitution companions, at [lexifina/united-states-northern-mariana-islands-law](https://github.com/lexifina/united-states-northern-mariana-islands-law). This copy is archived and kept for existing forks.
+
 # The laws of the Northern Mariana Islands, as a git repository
 
 <picture>
